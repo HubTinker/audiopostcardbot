@@ -435,39 +435,4 @@ pip install --upgrade Pillow
 
 ---
 
-## 📄 Лицензия
-
-Распространяется под лицензией MIT.  
-См. файл [LICENSE](LICENSE) для подробностей.
-
----
-
-## 👨‍💻 Автор
-
-Создано с ❤️ для Telegram-сообщества
-
-**Контакты:**
-- Telegram: [@your_username](https://t.me/your_username)
-- Email: your.email@example.com
-
----
-
-## 🙏 Благодарности
-
-- [pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI) — Python Telegram Bot API
-- [MoviePy](https://github.com/Zulko/moviepy) — Video editing with Python
-- [Pillow](https://python-pillow.org/) — Python Imaging Library
-- [FFmpeg](https://ffmpeg.org/) — Complete solution for recording, converting and streaming audio and video
-
----
-
-## ⚡ Быстрые ссылки
-
-- 📚 [Документация pyTelegramBotAPI](https://pytba.readthedocs.io/)
-- 🎬 [Документация MoviePy](https://zulko.github.io/moviepy/)
-- 🖼️ [Документация Pillow](https://pillow.readthedocs.io/)
-- 🤖 [Telegram Bot API](https://core.telegram.org/bots/api)
-
----
-
 **🎉 Удачи в создании открыток!**
